@@ -58,6 +58,16 @@ toolCard:
 search:
   label: 'Pesquisar'
 tools:
+  password-generator:
+    title: Password generator
+    description: Generate random passwords locally and optionally exclude duplicate or similar characters.
+    extra: Other symbols
+    unique: Exclude duplicates
+    similar: Exclude similar characters
+    invalid: Select a character group and a valid length.
+    limit: Maximum unique characters
+    generate: Generate new password
+    copied: Password copied
   categories:
     favorite-tools: 'Suas ferramentas favoritas'
     crypto: 'Cripto'

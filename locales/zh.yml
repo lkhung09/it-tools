@@ -58,6 +58,16 @@ toolCard:
 search:
   label: '搜索'
 tools:
+  password-generator:
+    title: Password generator
+    description: Generate random passwords locally and optionally exclude duplicate or similar characters.
+    extra: Other symbols
+    unique: Exclude duplicates
+    similar: Exclude similar characters
+    invalid: Select a character group and a valid length.
+    limit: Maximum unique characters
+    generate: Generate new password
+    copied: Password copied
   categories:
     favorite-tools: '我的收藏'
     crypto: '加密'
@@ -75,9 +85,6 @@ tools:
     title: 密码强度分析仪
     description: 使用此密码强度分析器和破解时间估计工具来发现密码的强度。
 
-  chronometer:
-    title: 计时器
-    description: 监控事物的持续时间。基本上是一种具有简单计时器功能的计时器。
   token-generator:
     title: Token 生成器
     description: 使用您想要的字符、大写或小写字母、数字和/或符号生成随机字符串。
@@ -104,17 +111,9 @@ tools:
     title: JSON 转 CSV
     description: 使用自动标头检测将JSON转换为CSV。
 
-  camera-recorder:
-    title: 摄像机记录器
-    description: 从网络摄像头或照相机拍摄照片或录制视频。
-
   keycode-info:
     title: Keycode 信息
     description: 查找任何按下的键的javascript键代码、代码、位置和修饰符。
-
-  emoji-picker:
-    title: Emoji 选择器
-    description: 轻松复制和粘贴Emoji表情符号，并获得每个表情符号的unicode和code points值.
 
   color-converter:
     title: Color 选择器
@@ -135,10 +134,6 @@ tools:
     title: SQL 美化和格式化
     description: 在线格式化和美化您的 SQL 查询（它支持各种 SQL 方言）。
 
-  benchmark-builder:
-    title: 基准生成器
-    description: 简单的在线基准构建器可以轻松比较任务的执行时间。
-
   git-memo:
     title: Git 备忘录
     description: Git是一种去中心化的版本管理软件。使用此备忘单，您可以快速访问最常见的git命令.
@@ -158,14 +153,6 @@ tools:
   yaml-prettify:
     title: YAML美化和格式化
     description: 将YAML字符串修饰为友好的可读格式。
-
-  eta-calculator:
-    title: ETA 计算器
-    description: ETA（估计到达时间）计算器，用于知道任务的近似结束时间，例如下载的结束时刻。
-
-  roman-numeral-converter:
-    title: 罗马数字转换器
-    description: 将罗马数字转换为数字，并将数字转换为罗马数字。
 
   hmac-generator:
     title: Hmac 生成器
@@ -210,10 +197,6 @@ tools:
     title: 用户代理分析器
     description: 从用户代理字符串中检测和分析浏览器、引擎、操作系统、CPU和设备类型/型号。
 
-  numeronym-generator:
-    title: 数字名称生成器
-    description: 数字名是一个用数字构成缩写的词。例如，“i18n”是“国际化”的名词，其中18表示单词中第一个i和最后一个n之间的字母数。
-
   case-converter:
     title: 大小写转换
     description: 更改字符串的大小写并在不同格式之间进行选择
@@ -257,10 +240,6 @@ tools:
   xml-formatter:
     title: XML 格式化
     description: 将XML字符串修饰为友好的可读格式。
-
-  temperature-converter:
-    title: 温度转换器
-    description: 开尔文、摄氏度、华氏度、兰金、德莱尔、牛顿、雷奥穆尔和罗默温度度数转换。
 
   chmod-calculator:
     title: Chmod 计算器

@@ -58,6 +58,16 @@ toolCard:
 search:
   label: Tìm kiếm
 tools:
+  password-generator:
+    title: Tạo mật khẩu
+    description: Tạo mật khẩu ngẫu nhiên ngay trên thiết bị, có thể loại ký tự trùng hoặc dễ nhầm.
+    extra: Ký hiệu bổ sung
+    unique: Không lặp ký tự
+    similar: Loại ký tự dễ nhầm
+    invalid: Chọn ít nhất một nhóm và độ dài hợp lệ.
+    limit: Số ký tự khác nhau tối đa
+    generate: Tạo mật khẩu mới
+    copied: Đã sao chép mật khẩu
   categories:
     favorite-tools: 'Công cụ yêu thích của bạn'
     crypto: Mã hóa
@@ -74,10 +84,6 @@ tools:
   password-strength-analyser:
     title: Bộ phân tích độ mạnh mật khẩu
     description: Khám phá độ mạnh của mật khẩu của bạn với công cụ phân tích độ mạnh mật khẩu chỉ chạy trên phía máy khách và ước tính thời gian phá mật khẩu.
-
-  chronometer:
-    title: Đồng hồ bấm giờ
-    description: Giám sát thời gian của một sự việc. Cơ bản là một đồng hồ bấm giờ với các tính năng đơn giản.
 
   token-generator:
     title: Trình tạo mã thông báo
@@ -106,16 +112,9 @@ tools:
     title: Chuyển đổi JSON thành CSV
     description: Chuyển đổi JSON thành CSV với việc tự động phát hiện tiêu đề.
 
-  camera-recorder:
-    title: Ghi lại camera
-    description: Chụp ảnh hoặc quay video từ webcam hoặc máy ảnh của bạn.
   keycode-info:
     title: Thông tin Keycode
     description: Tìm mã keycode, mã, vị trí và các phím điều khiển của bất kỳ phím nào được nhấn.
-
-  emoji-picker:
-    title: Bộ chọn biểu tượng cảm xúc
-    description: Sao chép và dán biểu tượng cảm xúc một cách dễ dàng và nhận giá trị unicode và mã điểm của mỗi biểu tượng cảm xúc.
 
   color-converter:
     title: Trình chuyển đổi màu
@@ -135,9 +134,6 @@ tools:
     title: Định dạng và làm đẹp SQL
     description: Định dạng và làm đẹp các truy vấn SQL của bạn trực tuyến (hỗ trợ nhiều ngôn ngữ SQL khác nhau).
 
-  benchmark-builder:
-    title: Trình tạo bảng đánh giá
-    description: Dễ dàng so sánh thời gian thực thi của các nhiệm vụ với trình tạo bảng đánh giá trực tuyến đơn giản này.
   git-memo:
     title: Lệnh Git
     description: Git là một phần mềm quản lý phiên bản phân tán. Với bảng ghi chú này, bạn sẽ có thể truy cập nhanh vào các lệnh Git phổ biến nhất.
@@ -157,14 +153,6 @@ tools:
   yaml-prettify:
     title: Định dạng và làm đẹp YAML
     description: Định dạng chuỗi YAML của bạn thành một định dạng dễ đọc và thân thiện với con người.
-
-  eta-calculator:
-    title: Máy tính ETA
-    description: Một máy tính ETA (Thời gian dự kiến đến) để biết thời gian kết thúc xấp xỉ của một nhiệm vụ, ví dụ như thời điểm kết thúc của một quá trình tải xuống.
-
-  roman-numeral-converter:
-    title: Bộ chuyển đổi số La Mã
-    description: Chuyển đổi số La Mã thành số và chuyển đổi số thành số La Mã.
 
   hmac-generator:
     title: Máy tạo HMAC
@@ -206,10 +194,6 @@ tools:
   user-agent-parser:
     title: Trình phân tích User-agent
     description: Phát hiện và phân tích trình duyệt, engine, hệ điều hành, CPU và kiểu/mô hình thiết bị từ chuỗi user-agent.
-
-  numeronym-generator:
-    title: Trình tạo Numeronym
-    description: Numeronym là một từ mà một số được sử dụng để tạo thành một từ viết tắt. Ví dụ, "i18n" là một numeronym của "internationalization" trong đó số 18 đại diện cho số chữ cái giữa chữ i đầu tiên và chữ n cuối cùng trong từ.
 
   case-converter:
     title: Chuyển đổi chữ hoa/chữ thường
@@ -253,10 +237,6 @@ tools:
   xml-formatter:
     title: Định dạng XML
     description: Định dạng chuỗi XML của bạn thành một định dạng dễ đọc và thân thiện với con người.
-
-  temperature-converter:
-    title: Bộ chuyển đổi nhiệt độ
-    description: Chuyển đổi độ nhiệt độ cho Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur và Rømer.
 
   chmod-calculator:
     title: Máy tính Chmod

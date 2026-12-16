@@ -80,6 +80,16 @@ toolCard:
 search:
   label: Suche
 tools:
+  password-generator:
+    title: Password generator
+    description: Generate random passwords locally and optionally exclude duplicate or similar characters.
+    extra: Other symbols
+    unique: Exclude duplicates
+    similar: Exclude similar characters
+    invalid: Select a character group and a valid length.
+    limit: Maximum unique characters
+    generate: Generate new password
+    copied: Password copied
   categories:
     favorite-tools: Deine Lieblingstools
     crypto: Krypto
@@ -97,11 +107,6 @@ tools:
     description: >-
       Ermittle die Stärke deines Passworts mit diesem Client-seitigen
       Passwortstärken-Analysator und Tool zur Schätzung der Knackzeit.
-  chronometer:
-    title: Chronometer
-    description: >-
-      Überwache die Dauer einer Sache. Im Grunde ein Chronometer mit einfachen
-      Chronometerfunktionen.
   token-generator:
     title: Token-Generator
     description: >-
@@ -130,19 +135,11 @@ tools:
   json-to-csv:
     title: JSON zu CSV
     description: Konvertiere JSON mit automatischer Headererkennung in CSV.
-  camera-recorder:
-    title: Kamera-Rekorder
-    description: Mache ein Foto oder nimm ein Video von deiner Webcam oder Kamera auf.
   keycode-info:
     title: Keycode-Info
     description: >-
       Finde den JavaScript-Keycode, den Code, den Standort und die Modifikatoren
       einer beliebigen gedrückten Taste.
-  emoji-picker:
-    title: Emoji-Picker
-    description: >-
-      Einfaches Kopieren und Einfügen von Emojis. Erhalte außerdem den Unicode-
-      und Codepunkt-Wert jedes Emojis.
   color-converter:
     title: Farbkonverter
     description: >-
@@ -166,11 +163,6 @@ tools:
     description: >-
       Formatiere und verschönere deine SQL-Abfragen online (unterstützt
       verschiedene SQL-Dialekte).
-  benchmark-builder:
-    title: Benchmark-Builder
-    description: >-
-      Vergleiche ganz einfach die Ausführungszeit von Aufgaben mit diesem sehr
-      einfachen Online-Benchmark-Builder.
   git-memo:
     title: Git-Spickzettel
     description: >-
@@ -192,16 +184,6 @@ tools:
   yaml-prettify:
     title: YAML verschönern und formatieren
     description: Verschönere deinen YAML-String in ein menschenlesbares Format.
-  eta-calculator:
-    title: ETA-Rechner
-    description: >-
-      Ein ETA (Estimated Time of Arrival)-Rechner, um die ungefähre Endzeit
-      einer Aufgabe zu erfahren, z. B. den Zeitpunkt des Endes eines Downloads.
-  roman-numeral-converter:
-    title: Römische Zahlen Konverter
-    description: >-
-      Konvertiere römische Zahlen in Dezimalzahlen und Dezimalzahlen in römische
-      Zahlen.
   hmac-generator:
     title: HMAC-Generator
     description: >-
@@ -253,13 +235,6 @@ tools:
     description: >-
       Erkenne und parse Browser, Engine, Betriebssystem, CPU und
       Gerätetyp/-modell aus einer User-Agent-Zeichenfolge.
-  numeronym-generator:
-    title: Numeronym-Generator
-    description: >-
-      Ein Numeronym ist ein Wort, bei dem eine Zahl verwendet wird, um eine
-      Abkürzung zu bilden. Zum Beispiel ist "i18n" ein Numeronym für
-      "internationalization", wobei 18 für die Anzahl der Buchstaben zwischen
-      dem ersten "i" und dem letzten "n" im Wort steht.
   case-converter:
     title: Fall-Konverter
     description: >-
@@ -304,11 +279,6 @@ tools:
   xml-formatter:
     title: XML-Formatter
     description: Verschönere deinen XML-String in ein menschenlesbares Format.
-  temperature-converter:
-    title: Temperaturkonverter
-    description: >-
-      Temperaturgradumrechnungen für Kelvin, Celsius, Fahrenheit, Rankine,
-      Delisle, Newton, Réaumur und Rømer.
   chmod-calculator:
     title: Chmod-Rechner
     description: >-

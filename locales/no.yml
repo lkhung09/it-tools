@@ -58,6 +58,16 @@ toolCard:
 search:
   label: Søk
 tools:
+  password-generator:
+    title: Password generator
+    description: Generate random passwords locally and optionally exclude duplicate or similar characters.
+    extra: Other symbols
+    unique: Exclude duplicates
+    similar: Exclude similar characters
+    invalid: Select a character group and a valid length.
+    limit: Maximum unique characters
+    generate: Generate new password
+    copied: Password copied
   categories:
     favorite-tools: 'Dine favoritt verktøy'
     crypto: Krypto
@@ -74,10 +84,6 @@ tools:
   password-strength-analyser:
     title: Analyseverktøy for passordstyrke
     description: Oppdag styrken av passordet ditt med dette kun-klient-maskin passordstyrke analyse verktøyet og se den estimerte knekketiden.
-
-  chronometer:
-    title: Kronometer
-    description: Overvåk varigheten av noe. I bunn og grunn et kronometer med enkle funksjoner.
 
   token-generator:
     title: Token generator
@@ -105,17 +111,9 @@ tools:
     title: JSON til CSV
     description: Konverter JSON til CSV med automatisk oppdagelse av headeren.
 
-  camera-recorder:
-    title: Kameraopptak
-    description: Ta et bilde eller spill inn en video med webkamera eller kameraet ditt.
-
   keycode-info:
     title: Tastekode info
     description: Finn javascript tastekode, kode, plassering og modifikatorer av hvilken som helst tast.
-
-  emoji-picker:
-    title: Emoji velger
-    description: Klipp og lim emojis og få unicode og kode verdien av hver emoji.
 
   color-converter:
     title: Farge konverter
@@ -137,10 +135,6 @@ tools:
     title: SQL forskjønning and format
     description: Formater og forskjønn SQL spørringene dine (den støtter forskjellige SQL dialekter).
 
-  benchmark-builder:
-    title: Bygg en referansemåler
-    description: Sammenlign enkelt kjøretiden av oppgaver med denne enkle referansemåls byggeren.
-
   git-memo:
     title: Git jukselapp
     description: Git er en desentralisert versjons håndterings programvare. Med denne jukselappen vil du få kjapp tilgang til de vanligste kommandoene.
@@ -160,14 +154,6 @@ tools:
   yaml-prettify:
     title: YAML forskjønning og formatering
     description: Forskjønn YAML strengene dine til et lettlest format.
-
-  eta-calculator:
-    title: ETA kalkulator
-    description: En ETA (Estimert Tid for Ankomst) kalkulator for å anslå den sannsynelige slutt tiden for en oppgave, for eksempel, slutttiden og varigheten av en filnedlastning.
-
-  roman-numeral-converter:
-    title: Romertall konverter
-    description: Konverter romertall til tall eller konverter tall til romertall.
 
   hmac-generator:
     title: Hmac generator
@@ -213,10 +199,6 @@ tools:
     title: User-agent analysering
     description: Detekter og parser nettleser, motor, OS, CPU, og enhet type/modell fra en user-agent tekst streng.
 
-  numeronym-generator:
-    title: Numeronym generator
-    description: Et numeronym er et ord hvor et nummer er brukt til å lage en forkortelse. For eksempel, "i18n" er et numeronym for "internasjonalisering" hvor 18 står for antall bokstaver mellom første bokstaven i og den siste bokstaven n i ordet.
-
   case-converter:
     title: Bokstavkonvertering
     description: Formater bokstavene med store eller små bokstaver, samt andre format.
@@ -260,10 +242,6 @@ tools:
   xml-formatter:
     title: XML formaterer
     description: Forskjønn en XML streng til et lettlest format.
-
-  temperature-converter:
-    title: Temperatur konverter
-    description: Temperatur konversjoner mellom Kelvin, Celsius, Fahrenheit, Rankine, Delisle, Newton, Réaumur, og Rømer.
 
   chmod-calculator:
     title: Chmod kalkulator
